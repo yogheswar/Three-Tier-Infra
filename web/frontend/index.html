@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Three Tier Web Application | Login</title>
+    <link rel="stylesheet" href="style.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <div class="background"></div>
+
+    <div class="login-container">
+      <div class="left-panel">
+        <h1>Enterprise Web Application</h1>
+        <p>Secure Three Tier Architecture using AWS EC2, RDS, PHP and MySQL.</p>
+        <ul>
+          <li>✔ Secure Login</li>
+          <li>✔ MySQL Database</li>
+          <li>✔ PHP Backend</li>
+          <li>✔ Hosted on AWS EC2</li>
+        </ul>
+      </div>
+
+      <div class="right-panel">
+        <div class="login-box">
+          <h2>Welcome Back 👋</h2>
+          <p class="subtitle">Login to continue</p>
+          <form action="../backend/login.php" method="POST">
+            <div class="input-box">
+              <label for="email">Email</label>
+              <input type="email" id="email" name="email" placeholder="Enter your email" required />
+            </div>
+
+            <div class="input-box">
+              <label for="password">Password</label>
+              <input type="password" id="password" name="password" placeholder="Enter your password" required />
+            </div>
+
+            <div class="options">
+              <label>
+                <input type="checkbox" onclick="togglePassword()" />
+                Show Password
+              </label>
+            </div>
+
+            <button type="submit" class="login-btn">Login</button>
+          </form>
+
+          <div class="bottom-text">
+            Don’t have an account?
+            <a href="register.html">Register</a>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
